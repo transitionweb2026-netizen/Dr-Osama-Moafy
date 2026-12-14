@@ -7,6 +7,8 @@
     "build": "next build --webpack",
     "start": "next start",
     "lint": "eslint",
+    "typecheck": "tsc --noEmit",
+    "check": "npm run lint && npm run typecheck && npm run build",
     "migrate:media": "tsx --env-file=.env.local scripts/migrate-media.ts",
     "migrate:content": "tsx --env-file=.env.local scripts/migrate-content.ts"
   },
