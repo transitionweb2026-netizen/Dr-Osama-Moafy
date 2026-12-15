@@ -48,9 +48,9 @@ export function VideoIntro({ content }: { content: VideoIntroContent }) {
         </div>
       </button>
       <div className="flex flex-col gap-6">
-        <h3 className="stagger-item font-label-md text-secondary uppercase tracking-[0.2em]">
+        <span className="stagger-item block font-label-md text-secondary uppercase tracking-[0.2em]">
           {content.eyebrow}
-        </h3>
+        </span>
         <h2 className="stagger-item delay-100 font-headline-lg text-headline-lg uppercase text-primary">
           {content.title}
         </h2>
